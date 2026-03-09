@@ -7,45 +7,44 @@
 
 body{
 font-family: "Comic Sans MS", Arial;
-background: linear-gradient(#ffd6eb,#ffeaf5);
+background: linear-gradient(135deg,#ffd6eb,#ffeaf5,#ffd1f0);
 margin:40px;
 }
 
 h1{
 text-align:center;
-color:#ff4fa3;
+color:#ff2f92;
+font-size:40px;
 }
 
 .container{
 background:white;
 border-radius:20px;
 padding:25px;
-margin-bottom:25px;
-box-shadow:0 4px 10px rgba(0,0,0,0.1);
+margin-bottom:30px;
+box-shadow:0 6px 15px rgba(0,0,0,0.15);
 }
 
 h2{
-color:#ff69b4;
-}
-
-.button{
-display:inline-block;
-padding:10px 15px;
-background:#ff69b4;
-color:white;
-border-radius:10px;
-text-decoration:none;
-margin-top:10px;
-}
-
-.button:hover{
-background:#ff3f9e;
+color:#ff4fa3;
 }
 
 .cat{
 text-align:center;
-font-size:30px;
+font-size:35px;
 margin-bottom:20px;
+}
+
+iframe{
+border-radius:15px;
+margin-top:15px;
+border:2px solid #ffc0dd;
+}
+
+.footer{
+text-align:center;
+margin-top:40px;
+font-size:22px;
 }
 
 </style>
@@ -65,87 +64,80 @@ margin-bottom:20px;
 <h2>Identitas</h2>
 
 <p>
-Nama : <b>Nabila Amanda</b> <br>
-NIM : <b>251410023</b> <br>
+Nama : <b>Nabila Amanda</b><br>
+NIM : <b>251410023</b><br>
 Kelas : <b>SI 2A</b>
 </p>
 
 </div>
+
 
 <div class="container">
 
 <h2>Pengertian OOP</h2>
 
 <p>
-Object Oriented Programming (OOP) adalah paradigma pemrograman yang berfokus pada objek. 
-Objek merupakan representasi dari suatu benda atau konsep di dunia nyata yang memiliki 
-data (atribut) dan perilaku (method). Dengan menggunakan OOP, program dapat dibuat lebih 
-terstruktur, mudah dipahami, dan mudah dikembangkan.
+Object Oriented Programming (OOP) adalah paradigma pemrograman yang berfokus pada objek.
+Objek merupakan representasi dari suatu benda atau konsep yang memiliki atribut dan method.
+Dengan konsep ini, program menjadi lebih terstruktur dan mudah dipahami.
 </p>
 
 <p>
-Dalam OOP, program dibangun menggunakan class sebagai blueprint atau cetakan untuk 
-membuat objek. Setiap objek dapat memiliki data dan fungsi yang berbeda sesuai kebutuhan.
+Dalam OOP, program dibangun menggunakan class sebagai blueprint untuk membuat objek.
+Setiap objek dapat memiliki data dan fungsi yang berbeda sesuai kebutuhan program.
 </p>
 
 </div>
+
 
 <div class="container">
 
 <h2>Konsep Dasar OOP</h2>
 
-<p><b>1. Class</b><br>
-Class adalah blueprint atau cetakan untuk membuat objek. Class berisi atribut dan method.</p>
-
-<p><b>2. Object</b><br>
-Object adalah hasil dari pembuatan class yang dapat digunakan dalam program.</p>
-
-<p><b>3. Encapsulation</b><br>
-Encapsulation adalah konsep menyembunyikan data agar tidak dapat diakses langsung dari luar class.</p>
-
-<p><b>4. Inheritance</b><br>
-Inheritance adalah konsep pewarisan sifat dari class induk ke class anak.</p>
-
-<p><b>5. Polymorphism</b><br>
-Polymorphism adalah kemampuan suatu method untuk memiliki banyak bentuk.</p>
+<p><b>Class</b> adalah blueprint atau cetakan untuk membuat objek.</p>
+<p><b>Object</b> adalah hasil dari pembuatan class.</p>
+<p><b>Encapsulation</b> adalah konsep menyembunyikan data.</p>
+<p><b>Inheritance</b> adalah pewarisan sifat dari class induk.</p>
+<p><b>Polymorphism</b> adalah kemampuan method memiliki banyak bentuk.</p>
 
 </div>
+
 
 <div class="container">
 
 <h2>1. Class Sederhana</h2>
 
-<p>Program ini menunjukkan contoh pembuatan class sederhana.</p>
+<p>Contoh program pembuatan class sederhana.</p>
 
-<a class="button" href="https://dartpad.dev/95b5ae2392d0a0eb4adaf01a18d9262f" target="_blank">
-Buka Program Dart
-</a>
+<iframe src="https://dartpad.dev/embed-inline.html?id=95b5ae2392d0a0eb4adaf01a18d9262f&run=true"
+width="100%" height="450"></iframe>
 
 </div>
+
 
 <div class="container">
 
 <h2>2. Object Instantiation</h2>
 
-<p>Program ini menunjukkan cara membuat objek dari sebuah class.</p>
+<p>Contoh pembuatan objek dari sebuah class.</p>
 
-<a class="button"https://dartpad.dev/d9c341d3220631f73aad2c7379b55ca1" target="_blank">
-Buka Program Dart
-</a>
+<iframe src="https://dartpad.dev/embed-inline.html?id=d9c341d3220631f73aad2c7379b55ca1&run=true"
+width="100%" height="450"></iframe>
 
 </div>
+
 
 <div class="container">
 
 <h2>3. Constructor</h2>
 
-<p>Constructor digunakan untuk memberikan nilai awal pada atribut ketika objek dibuat.</p>
+<p>Constructor digunakan untuk memberikan nilai awal pada atribut saat objek dibuat.</p>
 
-<a class="button" href="https://dartpad.dev/3e9855a94e1f14929aa4ef91ee66679a" target="_blank">
-Buka Program Dart
-</a>
+<iframe src="https://dartpad.dev/embed-inline.html?id=3e9855a94e1f14929aa4ef91ee66679a&run=true"
+width="100%" height="450"></iframe>
 
 </div>
+
 
 <div class="container">
 
@@ -153,11 +145,11 @@ Buka Program Dart
 
 <p>Program ini menggunakan class Mahasiswa untuk menyimpan data mahasiswa.</p>
 
-<a class="button" href="https://dartpad.dev/57913d2a889654eb6ce7c800ea62e363" target="_blank">
-Buka Program Dart
-</a>
+<iframe src="https://dartpad.dev/embed-inline.html?id=57913d2a889654eb6ce7c800ea62e363&run=true"
+width="100%" height="450"></iframe>
 
 </div>
+
 
 <div class="container">
 
@@ -165,23 +157,23 @@ Buka Program Dart
 
 <p>Encapsulation digunakan untuk menyembunyikan data menggunakan getter dan setter.</p>
 
-<a class="button" href="https://dartpad.dev/52028048d14ec6d77a522833bca76deb" target="_blank">
-Buka Program Dart
-</a>
+<iframe src="https://dartpad.dev/embed-inline.html?id=52028048d14ec6d77a522833bca76deb&run=true"
+width="100%" height="450"></iframe>
 
 </div>
+
 
 <div class="container">
 
 <h2>6. This Keyword</h2>
 
-<p>Keyword this digunakan untuk merujuk atribut yang ada di dalam class.</p>
+<p>Keyword <b>this</b> digunakan untuk merujuk atribut yang ada di dalam class.</p>
 
-<a class="button" href="https://dartpad.dev/dd7abf93f603d908927bde07891c0df3" target="_blank">
-Buka Program Dart
-</a>
+<iframe src="https://dartpad.dev/embed-inline.html?id=dd7abf93f603d908927bde07891c0df3&run=true"
+width="100%" height="450"></iframe>
 
 </div>
+
 
 <div class="container">
 
@@ -189,31 +181,31 @@ Buka Program Dart
 
 <p>Program ini menggunakan class Product untuk menyimpan data produk seperti nama dan harga.</p>
 
-<a class="button" href="https://dartpad.dev/8c5fdbcb9a90d510ada534a8d46348c1" target="_blank">
-Buka Program Dart
-</a>
+<iframe src="https://dartpad.dev/embed-inline.html?id=8c5fdbcb9a90d510ada534a8d46348c1&run=true"
+width="100%" height="450"></iframe>
 
 </div>
+
 
 <div class="container">
 
 <h2>Kesimpulan</h2>
 
 <p>
-Object Oriented Programming (OOP) merupakan metode pemrograman yang menggunakan konsep 
-objek dan class untuk membangun sebuah program. Dengan menggunakan OOP, program dapat 
-dibuat lebih terstruktur, mudah dipelihara, dan mudah dikembangkan.
+Object Oriented Programming membantu programmer membuat program yang lebih terstruktur,
+mudah dipahami, dan mudah dikembangkan. Dengan konsep class dan object,
+program dapat dibangun secara lebih sistematis.
 </p>
 
 <p>
-Konsep dasar OOP seperti class, object, encapsulation, inheritance, dan polymorphism 
-membantu programmer dalam mengelola kode program dengan lebih efisien.
+Konsep dasar seperti encapsulation, inheritance, dan polymorphism juga membantu
+mengatur kode program agar lebih rapi dan efisien.
 </p>
 
 </div>
 
-<div class="cat">
-🐱🌸🐱🌸🐱
+<div class="footer">
+🐱🌸 Terima Kasih 🌸🐱
 </div>
 
 </body>
